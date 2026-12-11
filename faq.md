@@ -1,5 +1,12 @@
 # Frequently Asked Questions for Able Launcher
 
+## Why no icon themes/packs, search in App Drawer, dragging actions everywhere?
+
+I have used several launchers/user interfaces over the years and have formed strong opinions about a lot of these features:
+- icons theming: I did have icon theming & shaping early on but removed it.  Seeing every app icon the same color, shape, style is something you enable, see what it looks like, and then turn back off.
+- search in App Drawer: Once you organize your apps into folders and tabs, your muscle memory takes over.  You know where you put things.  Typing to search each app on a device is the most non-practical interface design.  You forget what apps you have installed and it takes more clicks.
+- dragging actions: While nice, it is more code and race conditions to troubleshoot (e.g. when long press, collapse window after pause, keep drag item visible, etc.)  Third party launchers built on Android's reference launcher get this because the reference launcher has it all worked out.  All of those launchers also have at least 5 times more lines of code.  I used to have more drag-to-resize & moving icons from the Drawer to the homescreen but you see the code and it's like "'long-press > add to home' or 'long-press, bring up a widget resizer' already worked just fine.  Why make it more complex?"
+
 ## How do I create folders in the app drawer?
 
 1. Open the app drawer.
@@ -26,7 +33,7 @@ Backups are saved locally to a selected folder via the device file manager.
 - **Dock configuration:** Saved dock slot layouts.
 - **Preferences:** Dismissed onboarding tips and tutorial state.
 
-> **Note:** Home screen layouts and widget placements are not backed up, as screen dimensions, grid availability, and widget configurations vary across devices.
+> **Note:** Home screen layouts and widget placements are not backed up, as screen dimensions, grid availability, and widget configurations vary across devices.  Consequently, backkups of a home screen would not be as portable.  Additionally, backing up the App Drawer configuration is the bulk of setup.
 
 ### How to restore a backup
 
