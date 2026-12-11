@@ -1,9 +1,10 @@
 # Frequently Asked Questions for Able Launcher
 
-## Why no icon themes/packs, search in App Drawer, dragging actions everywhere?
+## Why no icon themes/packs, shadow/font/corner radius/padding setup, search in App Drawer, dragging actions everywhere?
 
 I have used several launchers/user interfaces over the years and have formed strong opinions about a lot of these features:
 - icons theming: I did have icon theming & shaping early on but removed it.  Seeing every app icon the same color, shape, style is something you enable, see what it looks like, and then turn back off.
+- extra customizations: Omg.  A launcher that does this adds a choice for every single design decision and you end up overwhelmed with decisions.  If the launcher looks good out-of-the box, they end up feeling decisions you think you must make or feel like you missed an opportunity for something neat.
 - search in App Drawer: Once you organize your apps into folders and tabs, your muscle memory takes over.  You know where you put things.  Typing to search each app on a device is the most non-practical interface design.  You forget what apps you have installed and it takes more clicks.
 - dragging actions: While nice, it is more code and race conditions to troubleshoot (e.g. when long press, collapse window after pause, keep drag item visible, etc.)  Third party launchers built on Android's reference launcher get this because the reference launcher has it all worked out.  All of those launchers also have at least 5 times more lines of code.  I used to have more drag-to-resize & moving icons from the Drawer to the homescreen but you see the code and it's like "'long-press > add to home' or 'long-press, bring up a widget resizer' already worked just fine.  Why make it more complex?"
 
